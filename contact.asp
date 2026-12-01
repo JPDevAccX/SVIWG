@@ -1,6 +1,6 @@
 <%
 title="Contact"
-lastUpdated="3rd August 2026"
+lastUpdated="6th November 2026"
 %>
 
 <!-- #include file = "include/header.inc" --> 
@@ -63,18 +63,18 @@ lastUpdated="3rd August 2026"
 
 					<article class="row border bg-light-subtle">
 						<div class="col-lg-3 fw-bold">
-							Gail Fagan
+							Melanie Messar
 						</div>
 						<div class="col-lg-2">
 							Newsletter
 						</div>
 						<div class="col-lg-4">
 							<img src="images/icons/envelope-at.svg" class="sviwg-small-icon" alt="">
-							<a href="mailto:gail.fagan106@gmail.com">gail.fagan106@gmail.com</a>
+							<a href="mailto:mmessar@hotmail.com">mmessar@hotmail.com</a><br>
 						</div>
 						<div class="col-lg-3">
 							<img src="images/icons/telephone.svg" class="sviwg-small-icon" alt="">
-							<a href="tel:0114 2667764">0114 2667764</a>
+							<a href="tel:07762 571543">07762 571543</a>
 						</div>
 					</article>
 

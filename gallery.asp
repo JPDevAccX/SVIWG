@@ -1,6 +1,6 @@
 <%
 title="Gallery"
-lastUpdated="18th September 2026"
+lastUpdated="2nd November 2026"
 %>
 
 <!-- #include file = "include/header.inc" --> 
@@ -30,6 +30,102 @@ lastUpdated="18th September 2026"
 				<h3 class="text-center">~ 2026 ~</h3>
 				<div class="d-flex flex-column gap-4">
 
+					<!-- CIRCULAR WALK FROM BASLOW TO PILSLEY AND HASSOP (22nd OCTOBER) -->
+					<section class="d-flex flex-column gap-4">
+						<h4 class="text-center">
+							CIRCULAR WALK FROM BASLOW TO PILSLEY AND HASSOP (22nd OCTOBER)
+							<br>
+							<span class="fs-5">(sent in by Joe Fagan and Katharine Ryan-Murray)</span>
+						</h4>
+
+						<div class="row gy-2 images-full-height-cover">
+							<div class="col-sm-10 col-md-8 col-lg-6 mx-auto text-center">
+								<figure class="figure">
+									<img src="images/photo_gallery/2026/From_Baslow_20261022_07.jpg"
+										alt="A full group photo showing members standing on a gravel path near some trees">
+									<figcaption class="figure-caption">Group photo</figcaption>
+								</figure>
+							</div>
+						</div>
+
+						<div class="row gy-2 images-full-height-cover">
+							<div class="col-sm-8 col-md-4 col-lg-3 mx-auto text-center">
+								<figure class="figure">
+									<img src="images/photo_gallery/2026/From_Baslow_20261022_02.webp"
+										alt="The group attempt to navigate a fallen tree in Bank Wood which is blocking their path">
+									<figcaption class="figure-caption">Fallen tree in the way!</figcaption>
+								</figure>
+							</div>
+							<div class="col-sm-8 col-md-4 col-lg-3 mx-auto text-center">
+								<figure class="figure">
+									<img src="images/photo_gallery/2026/From_Baslow_20261022_03.jpg"
+										alt="Members of the group walk around a spidery looking tree on an incline">
+									<figcaption class="figure-caption">Around a bare tree</figcaption>
+								</figure>
+							</div>
+							<div class="col-sm-8 col-md-4 col-lg-3 mx-auto text-center">
+								<figure class="figure">
+									<img src="images/photo_gallery/2026/From_Baslow_20261022_04.jpg"
+										alt="Walking along a narrow dirt path partially covered in yellow and orange leaves">
+									<figcaption class="figure-caption">Scattered autumn leaves</figcaption>
+								</figure>
+							</div>
+							<div class="col-sm-8 col-md-4 col-lg-3 mx-auto text-center">
+								<figure class="figure">
+									<img src="images/photo_gallery/2026/From_Baslow_20261022_05.jpg"
+										alt="Members walk carefully over a short curved stone bridge over a stream">
+									<figcaption class="figure-caption">Short bridge #1</figcaption>
+								</figure>
+							</div>
+							<div class="col-sm-8 col-md-4 col-lg-3 mx-auto text-center">
+								<figure class="figure">
+									<img src="images/photo_gallery/2026/From_Baslow_20261022_06.jpg"
+										alt="Another short stone bridge, this one a bit more flat">
+									<figcaption class="figure-caption">Short bridge #2</figcaption>
+								</figure>
+							</div>
+							<div class="col-sm-8 col-md-4 col-lg-3 mx-auto text-center">
+								<figure class="figure">
+									<img src="images/photo_gallery/2026/From_Baslow_20261022_08.jpg"
+										alt="Another group photo from the gravel path">
+									<figcaption class="figure-caption">Partial group photo</figcaption>
+								</figure>
+							</div>
+							<div class="col-sm-8 col-md-4 col-lg-3 mx-auto text-center">
+								<figure class="figure">
+									<img src="images/photo_gallery/2026/From_Baslow_20261022_09.jpg"
+										alt="Two sheep in a field look vaguely in the directon of the photographer">
+									<figcaption class="figure-caption">Nice and woolly for winter</figcaption>
+								</figure>
+							</div>
+						</div>
+					</section>
+
+					<hr>
+
+					<!-- WALK FROM HIGH BRADFIELD -->
+					<section class="d-flex flex-column gap-4">
+						<h4 class="text-center">
+							WALK FROM HIGH BRADFIELD (27th SEPTEMBER)
+							<br>
+							<span class="fs-5">(sent in by Maryline Tergella)</span>
+						</h4>
+
+						<div class="row gy-2 images-full-height-cover">
+							<div class="mx-auto text-center">
+								<figure class="figure">
+									<img src="images/photo_gallery/2026/From_High_Bradfield_20260926.webp" style="max-height: 600px;"
+										alt="A collage of five photos showing walkers, trees, and a field partioned by large boulders">
+									<figcaption class="figure-caption">
+										Photo collage
+									</figcaption>
+								</figure>
+							</div>
+						</div>
+					</section>
+
+					<hr>
+
 					<!-- PEAK PARK RANGERS WALK FROM FAIRHOLMES (17th SEPTEMBER) -->
 					<section class="d-flex flex-column gap-4">
 						<h4 class="text-center">
@@ -53,10 +149,10 @@ lastUpdated="18th September 2026"
 
 					<hr>
 
-					<!-- LONGSHAW ESTATE WALK (1st SEP) -->
+					<!-- LONGSHAW ESTATE WALK (1st SEPTEMBER) -->
 					<section class="d-flex flex-column gap-4">
 						<h4 class="text-center">
-							LONGSHAW ESTATE WALK (1st SEP)
+							LONGSHAW ESTATE WALK (1st SEPTEMBER)
 							<br>
 							<span class="fs-5">(sent in by Maryline Tergella)</span>
 						</h4>

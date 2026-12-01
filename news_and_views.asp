@@ -1,6 +1,6 @@
 <%
 title="News"
-lastUpdated="28th September 2026"
+lastUpdated="6th November 2026"
 %>
 
 <!-- #include file = "include/header.inc" --> 
@@ -20,9 +20,9 @@ lastUpdated="28th September 2026"
 						<span class="sviwg-large-font">
 							<b>GROUP PHOTOGRAPHS AND NEWS ITEMS WANTED!</b><br>
 							Please send any photos to us and we will put them on the website - <a href="mailto:sviwg_webmaster@proton.me">sviwg_webmaster@proton.me</a>.<br>
-							Please send articles for Newsletter to Gail Fagan
-							(tel: <a href="tel:0114 2667764">0114 2667764</a> / email:
-							<a href="mailto:gail.fagan106@gmail.com">gail.fagan106@gmail.com</a>)
+							Please send articles for Newsletter to Melanie Messar
+							(tel: <a href="tel:+44 7762 571543">+44 7762 571543</a> / email:
+							<a href="mailto:mmessar@hotmail.com">mmessar@hotmail.com</a>)
 						</span>
 					</div>
 				</div>
@@ -33,13 +33,75 @@ lastUpdated="28th September 2026"
 
 				 <div class="d-flex flex-column gap-5">
 
-						<article class="d-flex">
+					<article class="d-flex">
 						<div class="card mx-auto sviwg-text-card sviwg-news-card">
 							<div class="card-header d-flex gap-2">
 								<div class="flex-grow-1">
 									<h3 class="card-title d-flex gap-2 justify-content-between">
 										<div class="fs-5">
-											Possibility of holiday 2027
+											Obituary - Christine Hewitt
+										</div>
+									</h3>
+								</div>
+							</div>
+							<div class="card-body">
+								<p>
+									Christine was born in 1943. She came to Sheffield to work at the manpower services commission.
+								</p>
+								<p>
+									She soon became an Active member of our group; Leading many walks, and regularly taking part in coach rambles
+									and holidays. She served on the committee for many years, and acted as chair from 2012 to 2017.
+								</p>
+								<p>
+									I remember when I first enquired about joining the group she sent me a very long and detailed email with lots
+									of information, and then when we spoke on the phone she couldn’t have been more helpful.
+								</p>
+								<p>
+									I was always impressed at the AGM‘s when Christine told us exactly how many miles we had walked during the
+									year. She had a very warm and friendly personality, and a beautiful smile.
+								</p>
+								<p>
+									Christine joined the group as a guide, but her sight unfortunately deteriorated in later years, making many
+									things in life more difficult for her. We were all shocked and saddened to hear of her subsequent illness and
+									then passing. She will be remembered by those members who were fortunate enough to have known her.
+								</p>
+								<p>
+									- Sue
+								</p>
+							</div>
+							<div class="card-footer">
+								<article class="d-flex">
+									<div class="card mx-auto sviwg-text-card sviwg-news-comment ms-2 mt-3 mb-2">
+										<div class="card-header d-flex gap-2">
+											<div class="flex-grow-1">
+												<h3 class="card-title d-flex gap-2 justify-content-between">
+													<div class="fs-5">
+														Memories from Margaret
+													</div>
+												</h3>
+											</div>
+										</div>
+										<div class="card-body">
+											<p>
+												Christine &amp; I have been friends for over 20yrs. We walked together with her sister. When deciding
+												which way to go if we said right she would say left. Then after a minute or so she would say
+												&#039;actually I think today this would be a better way&#039;. I said good bye a few weeks ago when she
+												didn&#039;t recognise me.
+											</p>
+										</div>
+									</div>
+								</article>
+							</div>
+						</div>
+					</article>
+
+					<article class="d-flex">
+						<div class="card mx-auto sviwg-text-card sviwg-news-card">
+							<div class="card-header d-flex gap-2">
+								<div class="flex-grow-1">
+									<h3 class="card-title d-flex gap-2 justify-content-between">
+										<div class="fs-5">
+											Possibility of group holiday 2027
 										</div>
 									</h3>
 								</div>
@@ -71,33 +133,6 @@ lastUpdated="28th September 2026"
 								<div class="flex-grow-1">
 									<h3 class="card-title d-flex gap-2 justify-content-between">
 										<div class="fs-5">
-											From our friend Anne
-										</div>
-									</h3>
-								</div>
-							</div>
-							<div class="card-body">
-								<p>
-									I would like to convey my gratitude to all my friends in the group for their lovely messages
-									of support for my recovery also thanks for the gorgeous flowers which cheered me up.
-									I am getting there slow but sure not as fast as I would like, missing everyone, lots of love Anne.
-								</p>
-								<p>
-									Anne earlier sent in the card below created by her daughter to express her gratitude to the SVIWG.
-								</p>
-								<div>
-									<img style="max-width:100%; max-height: 480px;" src="images/misc/AnneBatty_Card.png" />
-								</div>
-							</div>
-						</div>
-					</article>
-
-					<article class="d-flex">
-						<div class="card mx-auto sviwg-text-card sviwg-news-card">
-							<div class="card-header d-flex gap-2">
-								<div class="flex-grow-1">
-									<h3 class="card-title d-flex gap-2 justify-content-between">
-										<div class="fs-5">
 											Walk Leaders 2027
 										</div>
 									</h3>
@@ -111,55 +146,6 @@ lastUpdated="28th September 2026"
 								</p>
 								<p>
 									Thank you.
-								</p>
-							</div>
-						</div>
-					</article>
-
-					<article class="d-flex">
-						<div class="card mx-auto sviwg-text-card sviwg-news-card">
-							<div class="card-header d-flex gap-2">
-								<div class="flex-grow-1">
-									<h3 class="card-title d-flex gap-2 justify-content-between">
-										<div class="fs-5">
-											<time datetime="2026-11-03">
-												TUESDAY 3rd NOVEMBER
-											</time> - Training Day
-										</div>
-									</h3>
-								</div>
-							</div>
-							<div class="card-body">
-								<p>
-									Our sighted guide training day will be Tuesday 3rd November 10 until 12pm at SRSB Mappin Street.
-									We have spaces for others to join so if you have already had training some time ago and would like
-									a refresher, please contact	<a href="mailto:gail.fagan106@gmail.com">gail.fagan106@gmail.com</a>.
-									Thank you.
-								</p>
-							</div>
-							<div class="card-footer">
-								- Gail Fagan
-							</div>
-						</div>
-					</article>
-					
-					<article class="d-flex">
-						<div class="card mx-auto sviwg-text-card sviwg-news-card">
-							<div class="card-header d-flex gap-2">
-								<div class="flex-grow-1">
-									<h3 class="card-title d-flex gap-2 justify-content-between">
-										<div class="fs-5">
-											Coach Ramble Cancelled
-										</div>
-									</h3>
-								</div>
-							</div>
-							<div class="card-body">
-								<p>
-									Unfortunately, we have had to cancel the Coach ramble due to Anne Batty&#039;s recent heart surgery.
-									Ann	instigated this walk for us and was very keen to take our group on this walk.
-									Hopefully we can do it next year as we did not think it was fair to do this walk without her.
-									Mike Wilson has kindly volunteered to do a Wednesday walk for us at short notice so thank you Mike!
 								</p>
 							</div>
 						</div>

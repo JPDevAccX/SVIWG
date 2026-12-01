@@ -1,6 +1,6 @@
 <%
 title="Events"
-lastUpdated="28th September 2026"
+lastUpdated="2nd November 2026"
 %>
 
 	<!-- #include file = "include/header.inc" -->
@@ -86,74 +86,52 @@ lastUpdated="28th September 2026"
 								<th scope="col" class="text-end">Register</th>
 							</tr>
 						</thead>
-						<tbody>
-							<tr class="">
-								<td>TUE 6&nbsp;OCT</td>
-								<td class="text-center text-uppercase">
-									<a href="#event_29">
-										Memorial Walk: Graves Park to St James Church
-									</a>
-								</td>
-								<td class="text-end">
-									2 OCT
-								</td>
-							</tr>
-							<tr class="">
-								<td>WED 14&nbsp;OCT</td>
-								<td class="text-center text-uppercase">
-									<a href="#event_216">
-										Bamford Edge, Bamford to Ladybower reservoir, return via old railway line
-									</a>
-								</td>
-								<td class="text-end">
-									9 OCT
-								</td>
-							</tr>
-							<tr class="">
-								<td>THU 22&nbsp;OCT</td>
-								<td class="text-center text-uppercase">
-									<a href="#event_217">
-										Bakewell Road, Pilsley, Hassop, South Bank Woods, Bubnell
-									</a>
-								</td>
-								<td class="text-end">
-									16 OCT
-								</td>
-							</tr>
-							<tr class="">
-								<td>SUN 25&nbsp;OCT</td>
-								<td class="text-center text-uppercase">
-									<a href="#event_31">
-										Woodthorpe Hall, Holmesfield Church, Gillfield Woods, Cricket Inn
-									</a>
-								</td>
-								<td class="text-end">
-									20 OCT
-								</td>
-							</tr>
-							<tr class="">
-								<td>TUE 3&nbsp;NOV</td>
-								<td class="text-center text-uppercase">
-									<a href="#event_32">
-										A walk around Dam Flask
-									</a>
-								</td>
-								<td class="text-end">
-									30 OCT
-								</td>
-							</tr>
-							<tr class="">
-								<td>TUE 3&nbsp;NOV</td>
-								<td class="text-center text-uppercase">
-									<a href="#event_169">
-										Training Day
-									</a>
-								</td>
-								<td class="text-end">
-									N/A
-								</td>
-							</tr>
-						</tbody>
+							<tbody>
+								<tr>
+									<td>WED 11&nbsp;NOV</td>
+									<td class="text-center text-uppercase">
+										<a href="#event_33">
+											Hathersage, Coppice Wood, Upper Padley, Oxhay Wood, Greenwood Farm, Scraperlow
+										</a>
+									</td>
+									<td class="text-end">
+										6 NOV
+									</td>
+								</tr>
+								<tr>
+									<td>THU 19&nbsp;NOV</td>
+									<td class="text-center text-uppercase">
+										<a href="#event_218">
+											Rangers walk from Fairholmes
+										</a>
+									</td>
+									<td class="text-end">
+										13 NOV
+									</td>
+								</tr>
+								<tr>
+									<td>SUN 22&nbsp;NOV</td>
+									<td class="text-center text-uppercase">
+										<a href="#event_34">
+											Shirtcliff Brook / Wood, Shire Brook Valley Reserve, Linley Bank Meadows Reserve, Shire Brook Reserve
+										</a>
+									</td>
+									<td class="text-end">
+										18 NOV
+									</td>
+								</tr>
+								<tr>
+									<td>TUE 1&nbsp;DEC</td>
+									<td class="text-center text-uppercase">
+										<a href="#event_219">
+											Christmas walk and lunch
+										</a>
+									</td>
+									<td class="text-end">
+										13 NOV
+									</td>
+								</tr>
+							</tbody>
 					</table>
 				</section>
 
@@ -189,283 +167,198 @@ lastUpdated="28th September 2026"
 				<h2 class="text-center" id="upcoming_sviwg_events">SVIWG EVENT DETAILS</h2>
 				<div class="d-flex flex-column gap-5">
 			
-					<article class="d-flex" id="event_29">
+					<article class="d-flex" id="event_33">
 						<div class="card mx-auto sviwg-text-card sviwg-text-card-walk-sviwg">
 							<div class="card-header">
 								<h3 class="card-title fs-5">
-									<time datetime="2026-10-06">
-										TUESDAY 6th OCTOBER
-									</time>
-									-
-									Memorial Walk: Graves Park to St James Church
+									<time datetime="2026-11-11">WEDNESDAY 11th NOVEMBER</time>
+									- Hathersage, Coppice Wood, Upper Padley, Oxhay Wood, Greenwood Farm, Scraperlow
 								</h3>
 							</div>
 							<ul class="list-group list-group-flush">
-								<li class="list-group-item ">
+								<li class="list-group-item">
 									<b>Meet at:</b>
-									Sheffield Interchange 9.30 to catch the no 43 bus on Flat Street leaving 10.04 to
-									Charles Ashmore Road where the walk starts 10.30.<br>
-									It is important that all members meet at the starting point of bus interchange and not
-									make their own way to Flat Street.
+									Sheffield Station 9.30 to catch the 09.45 272 bus to Hathersage village centre/George Hotel a. 1025 where the
+									walk will start at 1030.
 								</li>
-								<li class="list-group-item ">
+								<li class="list-group-item">
 									<b>The Route:</b>
-									Walking through Graves Park to St James Church for a short memorial for those who are no longer
-									with us, then on to the Rose Cafe for lunch. After lunch walking back to Charles Ashmore Road.
+									Hathersage – Leadmill Bridge – Coppice Wood – Upper Padley – Oxhay Wood – Greenwood Farm – Scraperlow –
+									Hathersage.
 								</li>
-								<li class="list-group-item ">
+								<li class="list-group-item">
 									<b>Distance:</b>
-									~3 miles.
+									~5 miles.
 								</li>
-								<li class="list-group-item ">
+								<li class="list-group-item">
 									<b>Terrain:</b>
-									Good paths and tracks.
+									Good paths and tracks throughout though some may be muddy at times. Mainly wicket gates with the odd stile.
+									Gradual uphills, one slightly steeper downhill through the woods into Hathersage.
 								</li>
-								<li class="list-group-item ">
+								<li class="list-group-item">
 									<b>The Leaders:</b>
-									Norman Pearson (<a href="tel:07803 437931">07803 437931</a>)
+									Steve Brown (<a href="tel:07801 906126">07801 906126</a>)
 									for any walk enquiries.
 								</li>
-								<li class="list-group-item ">
+								<li class="list-group-item">
 									<b>Registration:</b>
 									Please contact Martin Wing (<a href="tel:07747 443812">07747 443812</a> or
 									<a href="mailto:mrmartinwing@gmail.com">mrmartinwing@gmail.com</a>)
-									by Friday 2nd October.
+									by Friday 6th November.
 								</li>
 							</ul>
 							<div class="card-footer">
 								<p>
-									Please let Martin know where you will start the walk to ensure
-									enough sighted guides to meet at the start.
+									Steve will meet the group at Hathersage.
+								</p>
+								<p>
+									Walk can be shortened by catching 272 bus at the Millstone Inn at about 4 miles. Toilets at Hathersage at walk
+									start/finish. Buses back to Sheffield at 1451/1630. Alternative rail services available from Sheffield to
+									Hathersage and return.
+								</p>
+								<p>
+									Please let Martin know where you will meet the group to ensure enough guides at the start of the walk to meet
+									VI&#039;s.
 								</p>
 							</div>
 						</div>
 					</article>
-
-					<article class="d-flex" id="event_216">
+					<article class="d-flex" id="event_218">
 						<div class="card mx-auto sviwg-text-card sviwg-text-card-walk-sviwg">
 							<div class="card-header">
 								<h3 class="card-title fs-5">
-									<time datetime="2026-10-14">
-										WEDNESDAY 14th OCTOBER
-									</time>
-									-
-									Bamford Edge, Bamford to Ladybower reservoir, return via old railway line
+									<time datetime="2026-11-19">THURSDAY 19th NOVEMBER</time>
+									- Rangers walk from Fairholmes
 								</h3>
 							</div>
 							<ul class="list-group list-group-flush">
-								<li class="list-group-item ">
+								<li class="list-group-item">
 									<b>Meet at:</b>
-									Sheffield Interchange (main foyer) 9.30 to catch 9.45 272 Castleton bus to Bamford turnaround,
-									arrives 10.29, car parking nearby.
+									Queen&#039;s Head Pub Pond Hill 9.15 leaving by minibus 9.30 travelling to Fairholmes where walk starts at 10am.
 								</li>
-								<li class="list-group-item ">
+								<li class="list-group-item">
 									<b>The Route:</b>
-									Below Bamford Edge and through Bamford to Ladybower reservoir and return via old railway line.
+									To be decided on the day due to weather conditions.
 								</li>
-								<li class="list-group-item ">
+								<li class="list-group-item">
 									<b>Distance:</b>
-									5 miles.
+									~8 miles.
 								</li>
-								<li class="list-group-item ">
+								<li class="list-group-item">
 									<b>Terrain:</b>
-									Good paths, tracks through fields and wooded areas and some minor roads and pavements
-									with a couple of stiles.
+									Moderate walking with some climbs, rocky paths, also some good ground.
 								</li>
-								<li class="list-group-item ">
+								<li class="list-group-item">
 									<b>The Leaders:</b>
-									Mike Wilson (<a href="tel:07538 001933">07538 001933</a>)
+									Peak Park Rangers (<a href="tel:07502 547221">07502 547221</a>)
 									for any walk enquiries.
 								</li>
-								<li class="list-group-item ">
+								<li class="list-group-item">
 									<b>Registration:</b>
 									Please contact Martin Wing (<a href="tel:07747 443812">07747 443812</a> or
 									<a href="mailto:mrmartinwing@gmail.com">mrmartinwing@gmail.com</a>)
-									by Friday 9th October.
+									by Friday 13th November.
 								</li>
 							</ul>
 							<div class="card-footer">
 								<p>
-									Please let Martin know where you will meet to make sure there are enough guides at the Interchange in
-									Sheffield.
-								</p>
-								<p>
-									Buses back from Bamford 272 at 14.45 and 16.24 and the 257 via Crosspool at 14.44 and 15.44.
+									Please let Martin know where you will meet the group to ensure enough guides at the start.
 								</p>
 							</div>
 						</div>
 					</article>
 
-					<article class="d-flex" id="event_217">
+					<article class="d-flex" id="event_34">
 						<div class="card mx-auto sviwg-text-card sviwg-text-card-walk-sviwg">
 							<div class="card-header">
 								<h3 class="card-title fs-5">
-									<time datetime="2026-10-22">
-										THURSDAY 22nd OCTOBER
-									</time>
-									-
-									Bakewell Road, Pilsley, Hassop, South Bank Woods, Bubnell
+									<time datetime="2026-11-22">SUNDAY 22nd NOVEMBER</time>
+									- Shirtcliff Brook / Wood, Shire Brook Valley Reserve, Linley Bank Meadows Reserve, Shire Brook Reserve
 								</h3>
 							</div>
 							<ul class="list-group list-group-flush">
-								<li class="list-group-item ">
+								<li class="list-group-item">
 									<b>Meet at:</b>
-									Sheffield Interchange (main foyer) 9.30 to catch the 9.40 218 bus to Baslow
-									where the walk starts 10.30.
+									Poundland High Street 9.25 to catch the 9.45 no 24 bus Arundel Gate stop AG3 to Woodhouse Co-Op Chapel Street
+									where the walk starts 10.12.
 								</li>
-								<li class="list-group-item ">
+								<li class="list-group-item">
 									<b>The Route:</b>
-									Crossing Bakewell Road, walking up steep hill to Pilsley, and on to Hassop for lunch,
-									returning through South Bank Woods and Bubnell.
+									Shirtcliff Brook, Shirtcliff Wood, Shire Brook Valley Nature Reserve, Linley Bank Meadows Nature Reserve, Shire
+									Brook Nature Reserve, back to Woodhouse Coop to catch the number 24 or 25 bus to town.
 								</li>
-								<li class="list-group-item ">
+								<li class="list-group-item">
 									<b>Distance:</b>
-									7-8 miles.
+									6 miles.
 								</li>
-								<li class="list-group-item ">
+								<li class="list-group-item">
 									<b>Terrain:</b>
-									Woodland fields and paths with a couple of steep hills.
+									Muddy woodland paths, good country park paths, grassy tracks. One short steep descent otherwise relatively flat.
 								</li>
-								<li class="list-group-item ">
+								<li class="list-group-item">
 									<b>The Leaders:</b>
-									Joe Fagan (<a href="tel:07791 634319">07791 634319</a>) for any walk enquiries.
+									Keiran (<a href="tel:07840 527010">07840 527010</a>)
+									for any walk enquiries.
 								</li>
-								<li class="list-group-item ">
+								<li class="list-group-item">
 									<b>Registration:</b>
-									Please contact Martin Wing (<a href="tel:07747 443812">07747 443812</a> or
-									<a href="mailto:mrmartinwing@gmail.com">mrmartinwing@gmail.com</a>)
-									by Friday 16th October.
+									Please contact
+									Martin Wing (<a href="tel:07747 443812">07747 443812</a> or <a
+										href="mailto:mrmartinwing@gmail.com">mrmartinwing@gmail.com</a>)
+									by
+									Wednesday 18th November.
 								</li>
 							</ul>
-							<div class="card-footer">
-								<p>
-									Joe will meet the group at Baslow.<br>
-									Please let Martin know where you will meet the group to cover VI&#039;s in town.
-								</p>
-							</div>
 						</div>
 					</article>
 
-					<article class="d-flex" id="event_31">
+					<article class="d-flex" id="event_219">
 						<div class="card mx-auto sviwg-text-card sviwg-text-card-walk-sviwg">
 							<div class="card-header">
 								<h3 class="card-title fs-5">
-									<time datetime="2026-10-25">
-										SUNDAY 25th OCTOBER
-									</time>
-									-
-									Woodthorpe Hall, Holmesfield Church, Gillfield Woods, Cricket Inn
+									<time datetime="2026-12-01">TUESDAY 1st DECEMBER</time>
+									- Christmas walk and lunch
 								</h3>
 							</div>
 							<ul class="list-group list-group-flush">
-								<li class="list-group-item ">
+								<li class="list-group-item">
 									<b>Meet at:</b>
-									Sheffield Interchange (main foyer) 9.50 to catch 10.10 218 Bakewell bus to the Hillfoot Road stop
-									(opposite the Cross Scythes pub) at Totley, arrives 10.41.
+									Sheffield Cathedral, Church St. at 9.30 to catch the 120 FULWOOD bus on High Street at 9.47 am. Getting off at
+									Moorcroft Road where Hilary and Olwen will meet you.
 								</li>
-								<li class="list-group-item ">
+								<li class="list-group-item">
 									<b>The Route:</b>
-									Via Woodthorpe Hall to Holmesfield Church and back via Gillfield Woods and the Cricket Inn.
+									Walk will be 3 miles down the Mayfield valley. Then walking along Oakbrook Road and turning left up a short
+									distance to Fulwood Rd, arriving at the Bulls Head for our Christmas Lunch – booked for 12.30 pm.
 								</li>
-								<li class="list-group-item ">
-									<b>Distance:</b>
-									5.5 miles.
-								</li>
-								<li class="list-group-item ">
+								<li class="list-group-item">
 									<b>Terrain:</b>
-									An undulating walk through farmers fields, woodland and some urban areas with a couple of stiles.
-								</li>
-								<li class="list-group-item ">
-									<b>The Leaders:</b>
-									Mike Wilson (<a href="tel:07538 001933">07538 001933</a>) for any walk enquiries.
-								</li>
-								<li class="list-group-item ">
-									<b>Registration:</b>
-									Please contact Martin Wing (<a href="tel:07747 443812">07747 443812</a> or
-									<a href="mailto:mrmartinwing@gmail.com">mrmartinwing@gmail.com</a>)
-									by Tuesday 20th October.
+									Quiet lanes and good paths.
 								</li>
 							</ul>
 							<div class="card-footer">
 								<p>
-									Please let Martin know where you will meet the group.
+									The 120-bus stops are just outside the Bulls Head pub.<br>If you have any problems on the day, please phone
+									Hilary – 07443899564.
 								</p>
-							</div>
-						</div>
-					</article>
-
-					<article class="d-flex" id="event_32">
-						<div class="card mx-auto sviwg-text-card sviwg-text-card-walk-sviwg">
-							<div class="card-header">
-								<h3 class="card-title fs-5">
-									<time datetime="2026-11-03">
-										TUESDAY 3rd NOVEMBER
-									</time>
-									-
-									A walk around Dam Flask
-								</h3>
-							</div>
-							<ul class="list-group list-group-flush">
-								<li class="list-group-item ">
-									<b>Meet at:</b>
-									Cathedral Tram stop 9am Church Street to catch either the yellow or blue route tram to Hillsborough.
-									They alternate every 5 minutes, alighting at Hillsborough.
-									Cross over the road to Hillsborough bus terminus and catch the 9.45 no 61 bus to Low Bradfield.
-									Arrives bus turning circle at Annett Lane / Fair House Lane Junction at	10.13.
-									Plenty of car parking nearby or in Bradfield car park.
-								</li>
-								<li class="list-group-item ">
-									<b>The Route:</b>
-									An easy flat route around Dam Flask.
-								</li>
-								<li class="list-group-item ">
-									<b>Distance:</b>
-									3 miles.
-								</li>
-								<li class="list-group-item ">
-									<b>Terrain:</b>
-									Unknown.
-								</li>
-								<li class="list-group-item ">
-									<b>The Leaders:</b>
-									Angela Elliott (<a href="tel:07798 980793">07798 980793</a>) for any walk enquiries.
-								</li>
-								<li class="list-group-item ">
-									<b>Registration:</b>
-									Please contact Martin Wing (<a href="tel:07747 443812">07747 443812</a> or
-									<a href="mailto:mrmartinwing@gmail.com">mrmartinwing@gmail.com</a>)
-									by Friday 30th October.
-								</li>
-							</ul>
-							<div class="card-footer">
 								<p>
-									Please remember to let Martin know you&#039;ll be attending so that he can make sure there are enough guides at
-									the start of the walk and to ensure that we have all group members travelling by tram together.
+									Please see <a href="docs/xmas_menu_2026.pdf" target="_blank">this menu</a>
+									and let Hilary have your menu choices by <b>Friday 13th November</b>.<br>
+									0114 230 6604 / hilarymyers16@gmail.com / +44 7443 899564.<br>
+									A £5 deposit is required at time of booking.
+									If possible please transfer your £5 deposit to the group’s bank account at HSBC:
 								</p>
-							</div>
-						</div>
-					</article>
-					<article class="d-flex" id="event_169">
-						<div class="card mx-auto sviwg-text-card sviwg-text-card-walk-sviwg">
-							<div class="card-header">
-								<h3 class="card-title fs-5">
-									<time datetime="2026-11-03">
-										TUESDAY 3rd NOVEMBER
-									</time>
-									-
-									Training Day
-								</h3>
-							</div>
-							<div class="card-body ">
 								<p>
-									Our sighted guide training day will be Tuesday 3rd November 10 until 12pm at SRSB Mappin Street.
-									We have spaces for others to join so if you have already had training some time ago and would like
-									a refresher, please contact <a href="mailto:gail.fagan106@gmail.com">gail.fagan106@gmail.com</a>.
+									<b>Account name:</b> Sheffield visually impaired walking group/SVIWG<br>
+									<b>Sort code:</b> 40 41 07<br>
+									<b>Account number:</b> 71852566
+								</p>
+								<p>
+									If you are unable to do a bank transfer please let Hilary know.
+								</p>
+								<p>
 									Thank you.
 								</p>
-							</div>
-							<div class="card-footer">
-								- Gail
 							</div>
 						</div>
 					</article>
@@ -567,28 +460,6 @@ lastUpdated="28th September 2026"
 								</p>
 								<p>
 									Thank you.
-								</p>
-							</div>
-						</div>
-					</article>
-
-					<article class="d-flex">
-						<div class="card mx-auto sviwg-text-card sviwg-text-card-walk-news">
-							<div class="card-header d-flex gap-2">
-								<div class="flex-grow-1">
-									<h3 class="card-title d-flex gap-2 justify-content-between">
-										<div class="fs-5">
-											Coach Ramble Cancelled
-										</div>
-									</h3>
-								</div>
-							</div>
-							<div class="card-body">
-								<p>
-									Unfortunately, we have had to cancel the Coach ramble due to Anne Batty&#039;s recent heart surgery.
-									Ann instigated this walk for us and was very keen to take our group on this walk.
-									Hopefully we can do it next year as we did not think it was fair to do this walk without her.
-									Mike Wilson has kindly volunteered to do a Wednesday walk for us at short notice so thank you Mike!
 								</p>
 							</div>
 						</div>

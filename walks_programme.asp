@@ -202,7 +202,7 @@ lastUpdated="28th September 2026"
 							</tr>
 							<tr>
 								<td>22nd&nbsp;Nov</td>
-								<td class="text-end">Fiona and Kieran </td>
+								<td class="text-end">Fiona and Keiran </td>
 							</tr>
 						</tbody>
 					</table>

@@ -1,6 +1,6 @@
 <%
 title="Older News"
-lastUpdated="28th September 2026"
+lastUpdated="2nd November 2026"
 %>
 
 <!-- #include file = "include/header.inc" --> 
@@ -24,6 +24,82 @@ lastUpdated="28th September 2026"
 			<section class="border border-3 sviwg-large-font p-2 p-md-4 gap-2 d-flex flex-column">
 				<h2 class="text-center">POSTS</h2>
 				<div class="d-flex flex-column gap-5">
+
+					<article class="d-flex">
+						<div class="card mx-auto sviwg-text-card sviwg-news-card">
+							<div class="card-header d-flex gap-2">
+								<div class="flex-grow-1">
+									<h3 class="card-title d-flex gap-2 justify-content-between">
+										<div class="fs-5">
+											From our friend Anne
+										</div>
+									</h3>
+								</div>
+							</div>
+							<div class="card-body">
+								<p>
+									I would like to convey my gratitude to all my friends in the group for their lovely messages
+									of support for my recovery also thanks for the gorgeous flowers which cheered me up.
+									I am getting there slow but sure not as fast as I would like, missing everyone, lots of love Anne.
+								</p>
+								<p>
+									Anne earlier sent in the card below created by her daughter to express her gratitude to the SVIWG.
+								</p>
+								<div>
+									<img style="max-width:100%; max-height: 480px;" src="images/misc/AnneBatty_Card.png" />
+								</div>
+							</div>
+						</div>
+					</article>
+
+					<article class="d-flex">
+						<div class="card mx-auto sviwg-text-card sviwg-news-card">
+							<div class="card-header d-flex gap-2">
+								<div class="flex-grow-1">
+									<h3 class="card-title d-flex gap-2 justify-content-between">
+										<div class="fs-5">
+											<time datetime="2026-11-03">
+												TUESDAY 3rd NOVEMBER
+											</time> - Training Day
+										</div>
+									</h3>
+								</div>
+							</div>
+							<div class="card-body">
+								<p>
+									Our sighted guide training day will be Tuesday 3rd November 10 until 12pm at SRSB Mappin Street.
+									We have spaces for others to join so if you have already had training some time ago and would like
+									a refresher, please contact	<a href="mailto:gail.fagan106@gmail.com">gail.fagan106@gmail.com</a>.
+									Thank you.
+								</p>
+							</div>
+							<div class="card-footer">
+								- Gail Fagan
+							</div>
+						</div>
+					</article>
+
+					<article class="d-flex">
+						<div class="card mx-auto sviwg-text-card sviwg-news-card">
+							<div class="card-header d-flex gap-2">
+								<div class="flex-grow-1">
+									<h3 class="card-title d-flex gap-2 justify-content-between">
+										<div class="fs-5">
+											Coach Ramble Cancelled
+										</div>
+									</h3>
+								</div>
+							</div>
+							<div class="card-body">
+								<p>
+									Unfortunately, we have had to cancel the Coach ramble due to Anne Batty&#039;s recent heart surgery.
+									Ann	instigated this walk for us and was very keen to take our group on this walk.
+									Hopefully we can do it next year as we did not think it was fair to do this walk without her.
+									Mike Wilson has kindly volunteered to do a Wednesday walk for us at short notice so thank you Mike!
+								</p>
+							</div>
+						</div>
+					</article>
 
 					<article class="d-flex">
 						<div class="card mx-auto sviwg-text-card sviwg-news-card">

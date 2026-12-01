@@ -1,6 +1,6 @@
 <%
 title="Documents"
-lastUpdated="28th September 2026"
+lastUpdated="2nd November 2026"
 %>
 
 <!-- #include file = "include/header.inc" --> 
@@ -52,6 +52,7 @@ lastUpdated="28th September 2026"
 				<section>
 					<h4 class="text-center fs-5 text-light-emphasis fw-semibold">2026</h4>
 					<div class="row border border-4 text-center mx-0 text-bg-light pb-1">
+						<div class="col-3 p-2"><a href="docs/newsletters/SVIWG Newsletter November 2026.rtf" target="_blank">NOV</a></div>
 						<div class="col-3 p-2"><a href="docs/newsletters/SVIWG Newsletter October 2026.rtf" target="_blank">OCT</a></div>
 						<div class="col-3 p-2"><a href="docs/newsletters/SVIWG Newsletter September 2026.rtf" target="_blank">SEP</a></div>
 						<div class="col-3 p-2"><a href="docs/newsletters/SVIWG Newsletter August 2026.rtf" target="_blank">AUG</a></div>
